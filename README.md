@@ -43,7 +43,7 @@ You need JDK 18, SQL Server and the [Microsoft JDBC Driver](https://learn.micros
 
 3. Add a `DangNhap` row with the username `admin` to create the administrator.
 
-4. Set your SQL Server login in `src/Connection/Connections.java`. The app connects to `localhost:1433`.
+4. Copy `.env.example` to `.env` in the project root and set your SQL Server login. The app connects to `localhost:1433`.
 
 5. Run `Controller.Enterlogin`.
 
